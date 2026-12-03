@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adityapandeyjnv96-svg.github.io/AboutMe/sitemap.xml
